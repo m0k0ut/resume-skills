@@ -1,6 +1,6 @@
 ---
-name: Resume Tailor
-description: Customize resume for specific job postings while maintaining truthfulness
+name: resume-tailor
+description: Customize resume for specific job postings while maintaining truthfulness. Use when the user wants to tailor, customize, or target their resume for a specific job, company, or role.
 ---
 
 # Resume Tailor

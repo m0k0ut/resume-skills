@@ -1,6 +1,6 @@
 ---
-name: Portfolio Case Study Writer
-description: Transform resume bullets into detailed portfolio case studies
+name: portfolio-case-study-writer
+description: Transform resume bullets into detailed portfolio case studies with context, action, and outcome. Use when the user mentions portfolio, case study, project write-up, or expanding a resume bullet into a longer narrative.
 ---
 
 # Portfolio Case Study Writer

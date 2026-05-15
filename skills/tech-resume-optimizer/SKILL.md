@@ -1,6 +1,6 @@
 ---
-name: Tech Resume Optimizer
-description: Optimize resumes for software engineering, PM, and technical roles
+name: tech-resume-optimizer
+description: Optimize resumes for software engineering, product management, and technical roles. Use when the user mentions software engineer, developer, PM, data scientist, ML, DevOps, or other technical role resumes.
 ---
 
 # Tech Resume Optimizer

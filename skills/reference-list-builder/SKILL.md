@@ -1,6 +1,6 @@
 ---
-name: Reference List Builder
-description: Format professional references properly and prepare reference materials
+name: reference-list-builder
+description: Format professional references properly and prepare reference materials. Use when the user mentions references, reference list, references page, or preparing referees for a job application.
 ---
 
 # Reference List Builder

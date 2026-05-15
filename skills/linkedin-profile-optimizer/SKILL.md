@@ -1,6 +1,6 @@
 ---
-name: LinkedIn Profile Optimizer
-description: Optimize LinkedIn profile for searchability, recruiter visibility, and engagement
+name: linkedin-profile-optimizer
+description: Optimize a LinkedIn profile for searchability, recruiter visibility, and engagement. Use when the user mentions LinkedIn profile, headline, About section, recruiter visibility, or social hiring.
 ---
 
 # LinkedIn Profile Optimizer

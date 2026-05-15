@@ -1,6 +1,6 @@
 ---
-name: Resume ATS Optimizer
-description: Optimize resumes for Applicant Tracking Systems, check ATS compatibility, and analyze keyword match
+name: resume-ats-optimizer
+description: Optimize resumes for Applicant Tracking Systems, check ATS compatibility, and analyze keyword match. Use when the user mentions ATS, applicant tracking, keyword optimization, parsing, or getting past resume screening software.
 ---
 
 # Resume ATS Optimizer
