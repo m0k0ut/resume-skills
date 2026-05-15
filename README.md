@@ -5,11 +5,9 @@ A Claude Code plugin by **mokout** — 20 skills covering the full job-search wo
 ## Install
 
 ```sh
-/plugin marketplace add mokout/resume-skills
+/plugin marketplace add m0k0ut/resume-skills
 /plugin install resume-skills@resume-skills
 ```
-
-(Replace `mokout/resume-skills` with the GitHub `owner/repo` once published, or use a local path for testing.)
 
 ## Skills
 
