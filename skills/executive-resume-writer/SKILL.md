@@ -1,6 +1,6 @@
 ---
-name: Executive Resume Writer
-description: Create C-suite and VP level resumes emphasizing strategic leadership
+name: executive-resume-writer
+description: Create C-suite and VP-level resumes emphasizing strategic leadership, P&L ownership, and board-level impact. Use when the user mentions executive, C-suite, CEO, CFO, CTO, VP, director, or senior leadership resume.
 ---
 
 # Executive Resume Writer

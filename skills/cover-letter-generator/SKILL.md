@@ -1,6 +1,6 @@
 ---
-name: Cover Letter Generator
-description: Create personalized, compelling cover letters from resume and job description
+name: cover-letter-generator
+description: Create personalized, compelling cover letters from a resume and job description. Use when the user asks for a cover letter, application letter, or motivation letter for a specific role.
 ---
 
 # Cover Letter Generator

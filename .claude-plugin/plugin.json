@@ -3,8 +3,12 @@
   "description": "20 skills for resumes, cover letters, LinkedIn, interview prep, salary negotiation, and the full job-search workflow.",
   "version": "1.0.0",
   "author": {
-    "name": "mokout"
+    "name": "m0k0ut",
+    "url": "https://github.com/m0k0ut"
   },
+  "homepage": "https://github.com/m0k0ut/resume-skills",
+  "repository": "https://github.com/m0k0ut/resume-skills",
+  "license": "MIT",
   "keywords": [
     "resume",
     "cv",
@@ -14,6 +18,5 @@
     "job-search",
     "career",
     "ats"
-  ],
-  "license": "MIT"
+  ]
 }

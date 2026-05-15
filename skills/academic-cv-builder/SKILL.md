@@ -1,6 +1,6 @@
 ---
-name: Academic CV Builder
-description: Format CVs for academic positions with publications, grants, and teaching
+name: academic-cv-builder
+description: Format CVs for academic positions, including publications, grants, teaching, and research experience. Use when the user mentions academic CV, faculty job, tenure-track, postdoc, PhD, research position, or needs to list publications, grants, conferences, or teaching.
 ---
 
 # Academic CV Builder

@@ -1,6 +1,6 @@
 ---
-name: Resume Version Manager
-description: Track different resume versions, maintain master resume, manage tailored versions
+name: resume-version-manager
+description: Track different resume versions, maintain a master resume, and manage tailored variants. Use when the user mentions managing multiple resume versions, master resume, or organizing tailored copies.
 ---
 
 # Resume Version Manager

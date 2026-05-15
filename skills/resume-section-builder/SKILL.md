@@ -1,6 +1,6 @@
 ---
-name: Resume Section Builder
-description: Create targeted resume sections optimized for different experience levels and roles
+name: resume-section-builder
+description: Create targeted resume sections optimized for different experience levels and roles. Use when the user wants to build or rewrite specific sections like summary, skills, experience, education, or projects.
 ---
 
 # Resume Section Builder

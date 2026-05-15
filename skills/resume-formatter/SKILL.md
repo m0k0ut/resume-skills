@@ -1,6 +1,6 @@
 ---
-name: Resume Formatter
-description: Ensure ATS-friendly formatting and create clean scannable layouts
+name: resume-formatter
+description: Ensure ATS-friendly formatting and create clean, scannable layouts. Use when the user mentions resume format, layout, template, design, or fixing formatting issues.
 ---
 
 # Resume Formatter
